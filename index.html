@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <div class="container">
+        <div id="tab-bar">
+            <button class="tab-button"  data-tab="intro">intro</button>
+            <button class="tab-button"  data-tab="todo">todo list</button>
+            <button class="tab-button"  data-tab="filterSearch">filter search example</button>
+        </div>
+
+        <div class="tab-divider"></div>
+
+        <section id="intro" class="tab-page">
+            intro
+        </section>
+        
+        <section id="todo" class="tab-page hidden">
+            todo
+        </section>
+
+        <section id="filterSearch" class="tab-page hidden">
+            <h1>Filter search example</h1>
+            <input type="text" id="employee-search-input" placeholder="Search Employee">
+            <select name="" id="department-filter">
+                <option value="all">All</option>
+                <option value="engineering">Engineering</option>
+                <option value="payroll">Payroll</option>
+            </select>
+
+            <div id="employeeList"></div>
+        </section>
+    </div>
+
+    
+
+
+</body>
+</html>
