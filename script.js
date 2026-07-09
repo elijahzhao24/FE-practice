@@ -68,3 +68,26 @@ employeeFilter.addEventListener("change", e => {
 
 
 render();
+
+const pokeText = document.querySelector("#poke");
+const fetchedPoke = "pichu";
+
+async function loadPokemon() {
+    pokeText.textContent = "Loading...";
+
+    try {
+        const response = await fetch(`https://pokeapi.co/api/v2/pokemon/${fetchedPoke}`);
+
+        if (!response.ok) {
+            throw new Error("to load employees.");
+        }
+
+        const data = await response.json();
+
+        pokeText.textContent = data.name;
+    } catch (error) {
+        pokeText.textContent = "Error";
+    }
+}
+
+loadPokemon();
